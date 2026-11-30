@@ -1,0 +1,17 @@
+{
+  "name": "lab5-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторна робота №5: HTTP API та DynamoDB на osls (Варіант 3)",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node --test \"test/unit/*.test.js\"",
+    "test:unit": "node --test \"test/unit/*.test.js\"",
+    "test:integration": "node --test \"test/integration/*.test.js\""
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0"
+  }
+}
